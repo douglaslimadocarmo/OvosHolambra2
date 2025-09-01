@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "33479742941",
+    "firebase_url": "https://ovosholambra.firebaseio.com",
+    "project_id": "ovosholambra",
+    "storage_bucket": "ovosholambra.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33479742941:android:7f0da34c3b2cf286",
+        "android_client_info": {
+          "package_name": "com.example.douglas.ovosholambra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "33479742941-4v4ao2cj7jnlmmu27o4q425sakfusojv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.douglas.ovosholambra",
+            "certificate_hash": "ad89348efce501e440cabf3a646aa3600b4fc0b9"
+          }
+        },
+        {
+          "client_id": "33479742941-sp611krv189toae5ssl0h538tm94n4g7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtciRLlwC4K_gAP3vlfN56yEm9BdAJqvU"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "33479742941-sp611krv189toae5ssl0h538tm94n4g7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
